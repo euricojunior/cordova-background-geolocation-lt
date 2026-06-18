@@ -69,6 +69,14 @@
                 <param name="android-package" value="com.transistorsoft.cordova.bggeo.CDVBackgroundGeolocation"/>
             </feature>
         </config-file>
+
+        <config-file parent="/manifest/application" target="app/src/main/AndroidManifest.xml">
+          <meta-data
+            android:name="com.transistorsoft.locationmanager.license_key"
+            android:value="eyJhbGciOiJFZERTQSIsImtpZCI6ImVkMjU1MTktbWFpbi12MSJ9.eyJvcyI6ImFuZHJvaWQiLCJhcHBfaWQiOiJici5jb20ua2Fpcm9zdHJhY2suZHJpdmVyIiwib3JkZXJfbnVtYmVyIjoxNjU2MywicmVuZXdhbF91cmwiOiJodHRwczovL3Nob3AudHJhbnNpc3RvcnNvZnQuY29tL2NhcnQvMTA4NjMwNzM4NTc6MT9ub3RlPTEwOTc3IiwiY3VzdG9tZXJfaWQiOjk5NzUsInByb2R1Y3QiOiJjb3Jkb3ZhLWJhY2tncm91bmQtZ2VvbG9jYXRpb24iLCJrZXlfdmVyc2lvbiI6MSwiYWxsb3dlZF9zdWZmaXhlcyI6WyIuZGV2IiwiLmRldmVsb3BtZW50IiwiLnN0YWdpbmciLCIuc3RhZ2UiLCIucWEiLCIudWF0IiwiLnRlc3QiLCIuZGVidWciXSwibWF4X2J1aWxkX3N0YW1wIjoyMDI3MDcxNywiZ3JhY2VfYnVpbGRzIjowLCJlbnRpdGxlbWVudHMiOlsiY29yZSJdLCJpYXQiOjE3ODE4MjE0NDZ9.y5xeFpdi9KKc2-WQDR5JEHkwnibNT9Igfn6BJoVGBiBNTm-QVP4asRdmzOu7HEqFwzcTcg_L4-uimJ8A_fOrCA" />
+            <service android:name="com.transistorsoft.locationmanager.service.TrackingService" android:foregroundServiceType="location" />
+            <service android:name="com.transistorsoft.locationmanager.service.LocationRequestService" android:foregroundServiceType="location" />
+        </config-file>
      </platform>
 
      <!-- Browser (mock) -->
